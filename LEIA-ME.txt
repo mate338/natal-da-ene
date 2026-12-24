@@ -1,0 +1,9 @@
+Meu Natal tem cheiro de café • Matheus & Ene
+
+Extraia este ZIP em uma pasta nova e abra a pasta no VS Code. Para testar, abra index.html no navegador. Não precisa instalar dependências.
+
+Personalize os textos em index.html, os estilos em natal.css e o horário da primeira conversa na constante inicio em natal.js. Usei meia-noite de 1º de dezembro de 2025, horário de Brasília.
+
+Para publicar sem alterar a outra carta, crie um novo repositório privado no GitHub. Envie os arquivos extraídos com index.html na raiz. Na Vercel, importe esse repositório como um projeto novo. Use Other, mantenha a raiz padrão e deixe os comandos de build e a pasta de saída sem substituições. Faça o deploy e teste o link no celular antes de enviar.
+
+Atenção à privacidade. Se o site for público, qualquer pessoa com o link poderá ler a carta, mesmo se o repositório for privado.

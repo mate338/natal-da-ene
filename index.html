@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d37">
+<meta name="robots" content="noindex,nofollow">
+<title>Meu Natal tem cheiro de café ♥</title>
+<meta name="description" content="Duas cidades, um mesmo céu e uma surpresa de Natal.">
+<link rel="stylesheet" href="natal.css">
+<script defer src="natal.js"></script>
+</head>
+<body>
+<audio loop preload="metadata" src="dezembro.mp3"></audio>
+<canvas aria-hidden="true"></canvas>
+<header>
+<button class="circulo" id="voltar" aria-label="Voltar" hidden><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+<button class="circulo" id="som" aria-label="Ativar música" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="on" d="M16 9q3 3 0 6M19 6q6 6 0 12"/><path class="off" d="M16 10l5 5m0-5-5 5"/></svg></button>
+</header>
+<main>
+<section>
+<div class="rotulo">De Matheus, com amor</div>
+<h1>Ei, <i>Ene...</i></h1>
+<div class="caneca" aria-hidden="true"><img src="cafe.webp" alt=""><span>♡</span><span>♡</span><span>♥</span></div>
+<p id="saudade">Tem alguém morrendo de saudade de você nesta noite de Natal.</p>
+<button class="acao" data-ir="1"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Abrir minha surpresa</button>
+</section>
+<section hidden>
+<div class="rotulo">Para o meu Docinho de Café</div>
+<h2>Meu Natal tem<br><i>cheiro de café</i></h2>
+<button id="presente" class="caneca" aria-label="Descobrir o segredo da xícara"><img src="cafe.webp" alt=""><span>♡</span><span>♡</span><span>♥</span><b>✦</b></button>
+<p>Se eu pudesse escolher onde estar agora, estaria aí, passando um café pra você e roubando um beijo enquanto ele esfria.</p>
+<p>Você ama café de um jeito absurdo, eu sei.<br> E eu amo você desse jeitinho também.</p>
+<button class="acao" data-ir="2">Lembra como começou? <span>→</span></button>
+</section>
+<section hidden>
+<div class="rotulo">Nossa primeira conversa</div>
+<h2>1º de dezembro<br><i>de 2025</i></h2>
+<p>Naquele dia, eu só sabia que queria continuar conversando com você. Hoje, se pudesse, eu ficaria a noite inteira ouvindo você me contar como foi o seu dia.</p>
+<div id="tempo" role="timer" aria-label="Tempo desde o dia em que começamos a conversar">
+<div><b>00</b>dias</div><div><b>00</b>horas</div><div><b>00</b>minutos</div><div><b>00</b>segundos</div>
+</div>
+<p>E desde aquele dia, meu mundo ficou um pouquinho mais doce.</p>
+<button class="acao" data-ir="3">Tem uma carta pra você <span>→</span></button>
+</section>
+<section hidden>
+<div class="rotulo">Um abraço entre duas cidades</div>
+<h2>Pra você, <i>meu amor</i></h2>
+<button class="correio" id="abrir"><span class="envelope" aria-hidden="true"><span class="papel"></span><span class="bolso"></span><span class="tampa"></span><span class="lacre">♥</span></span>
+<span class="acao">Abrir minha carta</span></button>
+</section>
+<section hidden class="carta">
+<div class="rotulo">Feliz Natal</div>
+<h2>Minha Ene,</h2>
+<p>Meu Docinho de Café, hoje eu queria que a distância entre nós fosse só a largura de uma mesa, com duas xícaras de café e uma infinidade de assuntos pra conversar.</p>
+<p>Estou aqui com a minha família, você aí com a sua, e eu já sei o que vai me fazer falta à meia-noite. É te puxar pra perto, te dar um abraço demorado e falar baixinho no seu ouvido que eu te amo.</p>
+<p>Quem diria que aquela primeira conversa, em dezembro de 2025, ia me trazer até aqui, escrevendo linhas de código e tentando adivinhar em qual delas você ia sorrir? Meu palpite é que foi na xícara.</p>
+<p>Que Deus abençoe você, sua família e a nossa história. Quero viver muitos Natais ao seu lado. Quem sabe um dia a gente decore a nossa própria árvore, com você escolhendo as luzinhas e eu passando o café.</p>
+<p>Quando der meia-noite, olha pro céu um pouquinho. Vou olhar daqui também e te mandar aquele abraço.</p>
+<strong>Com amor, seu Matheus</strong>
+<button class="acao" data-ir="5">Antes de ir, clique aqui ♡</button>
+</section>
+<section hidden class="final">
+<div class="rotulo">Josiene</div>
+<div id="coracao" aria-hidden="true"></div>
+<h2>Eu te amo, <i>Ene.</i></h2>
+<p>Você é o meu pensamento favorito, a minha saudade mais bonita e o meu Docinho de Café.</p>
+<p>Que este seja um dos muitos Natais da nossa história.</p>
+<strong>Matheus &amp; Ene</strong>
+<button class="texto" data-ir="0">↻ &nbsp; Reviver nossa história</button>
+</section>
+</main>
+<div id="passos" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div>
+<button id="segredo" hidden aria-label="Abrir surpresa do café"><svg viewBox="0 0 32 32"><path d="M4 13h19v6a8 8 0 0 1-8 8h-3a8 8 0 0 1-8-8zM23 14h2a4 4 0 0 1 0 8h-2M3 30h24M10 10C5 6 13 6 9 2m7 8c-5-4 3-4-1-8"/></svg></button>
+<dialog aria-labelledby="vale"><button class="circulo" id="fechar" aria-label="Fechar vale">×</button><div class="rotulo">Só para a Ene</div>
+<img src="cafe.webp" alt="">
+<h2 id="vale">Vale um café comigo!</h2>
+<p>Com direito a abraços ilimitados, muitos beijinhos e uma dose generosa de carinho.</p>
+<p>Válido pra sempre. Inclusive depois de usar.</p>
+<strong>Seu namorado, Matheus</strong>
+</dialog>
+</body></html>
